@@ -11,5 +11,6 @@
     0.0.0.0 api.perplexity.ai
     0.0.0.0 www.perplexity.ai
     0.0.0.0 chat.deepseek.com
+    0.0.0.0 api.individual.githubcopilot.com
   '';
 }
