@@ -13,6 +13,7 @@
       ../../modules/io.nix
       ../../modules/eyepatch.nix
       ../../modules/docker.nix
+      ../../modules/firewall.nix
     ];
 
   networking.hostName = "nixos"; # Define your hostname.
