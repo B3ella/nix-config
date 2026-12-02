@@ -4,6 +4,13 @@
   programs.neovim.extraConfig = "hi Normal guibg=NONE";
   programs.nvf.enable = true;
   programs.nvf.settings.vim = {
+    autocmds = [
+      {
+        event = [ "FileType" ];
+        pattern = [ "markdown" ];
+        command = "setlocal wrap linebreak";
+      }
+    ];
     globals.mapleader = " ";
 
     theme = {
