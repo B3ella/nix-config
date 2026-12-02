@@ -22,5 +22,8 @@
     scrot
     kdePackages.kdenlive
     ardour
+    xsel
+    xclip
+    zip
   ];
 }
