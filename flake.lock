@@ -77,11 +77,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1795569384,
-        "narHash": "sha256-7hrJN1xPypAGQqKEi1yC8TR9J9zK05AWIdWZPLm14A0=",
+        "lastModified": 1795889457,
+        "narHash": "sha256-QGjOHqKMDr6X6cXW0N7EomGt9uXqDcyAY5enjJc1Ts4=",
         "owner": "B3ella",
         "repo": "marmota",
-        "rev": "8b92acd5fa3e3d5e1693f9f413d4ad32805e263d",
+        "rev": "a4b24cdd0c2cb46b7f722ea5480a709c27bad117",
         "type": "github"
       },
       "original": {
@@ -191,11 +191,11 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1794941510,
-        "narHash": "sha256-iZtLZ2bh2F1dvxiYYQNhXZTy7c2Lw9DpkD+Laq/pcog=",
+        "lastModified": 1795910339,
+        "narHash": "sha256-q46KN+QmrbACln5iX/I7V7Ho6oQLKJmSK2CLc0SZmxs=",
         "owner": "notashelf",
         "repo": "nvf",
-        "rev": "f6a21f9c22e9ddf9cf88f9faf31d82985058ba14",
+        "rev": "36c2bc3995208871b1e631a82ab078770c6d6ee1",
         "type": "github"
       },
       "original": {
